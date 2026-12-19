@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cargobulls.ru/sitemap.xml
+
+User-agent: Yandex
+Allow: /
